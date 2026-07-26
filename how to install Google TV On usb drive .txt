@@ -1,0 +1,73 @@
+LINKS TO THE DOWNLOAD THE FILES
+
+https://drive.google.com/uc?export=download&id=1SE8-vbkbSjNFzCNYliSR5-qH6W0nBQe9 THE GOOGLE TV ISO
+
+2. https://drive.google.com/uc?export=download&id=1-3Puxdo5DIerTZ-ouQRdSM0VJrrTrVa6&export=download&authuser=0 4GB DATA
+
+3. https://drive.google.com/uc?export=download&id=1oOxKsstxGJ7HiGtX-59kxJFwh-3RCzvQ 8GB DATA
+
+4. https://drive.google.com/uc?export=download&id=1WMqEaOyfWwgfEU7OafkV-bZVEP_A0Zyg&export=download&authuser=0 16GB DATA
+
+5. https://drive.usercontent.google.com/download?id=1yegqnTVKSE8kMlcWAuQ-CFkL4fxndNOc&export=download&authuser=0 32GB DATA
+
+6. https://drive.usercontent.google.com/download?id=1fcdmvrJkW8Y6G0vnbSbgP8DTZAnlGVw6&export=download&authuser=0 64GB DATA
+
+7. https://rufus.ie/en/ THE RUFUS
+
+___________________________________________________________________________________________________________________________________________
+
+
+STEP BY STEP HOW TO INSTALL GOOGLE TV ON USB DRIVE
+
+__________________________________________________________________________________________________________________________________________
+
+
+DOWNLOAD THE ISO GIVEN LINK
+
+2. INESRT THE USB DRIVE
+
+3. BACKUP THE DATA ON USB DRIVE
+
+4. DOWNLOAD THE RUFUS
+
+5. OPEN THE RUFUS
+
+SELECT YOUR USE DRIVE
+
+2. CLICK SELECT AND CHOOSE THE ANDROID TV ISO
+ 
+3. LEAVE DEFAULT SETTINGS UNLESS THE DOCUMENTATION SPECIFIES OTHERWISE
+
+4. CLICK START
+
+5. WAIT FOR THE PROCESS TO FINISH
+
+6. OPEN THE DISK MANAGEMENT
+
+7. SELECT THE PRIMARY PARTITION
+
+8. DETELE THE PARTITION
+
+9. MAKE THE NEW PARTITION
+
+10. GIVE THE NAME - SYSTEM
+
+11. SELECT THE EXFAT
+
+12. COPY THE 1 FILES
+
+13. CALLED SYSTEM.SFS
+
+14. GO THE STORAGES FOLDER
+
+16GB USB - 8GB DATA FILE
+
+32GB USB - 16GB DATA FILE
+
+64GB USB - 32 GB DATA FILE
+
+EXTARCT THE SELECTED FOLDER
+
+COPY DATA FILE TO SYSTEM
+
+NOW YOUR USB DRIVE TO GOOGLE TV SITCK NOW !
